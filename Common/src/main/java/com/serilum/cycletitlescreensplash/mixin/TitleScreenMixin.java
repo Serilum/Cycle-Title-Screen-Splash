@@ -1,5 +1,6 @@
 package com.serilum.cycletitlescreensplash.mixin;
 
+import com.serilum.collective.compat.SplashCompatibility;
 import com.serilum.cycletitlescreensplash.config.ConfigHandler;
 import net.minecraft.client.gui.components.SplashRenderer;
 import net.minecraft.client.gui.screens.Screen;
@@ -32,5 +33,9 @@ public abstract class TitleScreenMixin extends Screen {
 
 		this.splash = this.minecraft.gui.splashManager().getSplash();
 		tickCount = 0;
+
+		if (this.splash != null) {
+			SplashCompatibility.shownSplash = ((SplashRendererAccessor)this.splash).getSplash();
+		}
 	}
 }

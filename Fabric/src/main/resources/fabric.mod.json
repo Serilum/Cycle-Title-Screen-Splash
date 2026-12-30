@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "cycletitlescreensplash",
-  "version": "1.4",
+  "version": "1.5",
 
   "name": "Cycle Title Screen Splash",
   "description": "The splash text on the main menu will keep changing after a configurable delay.",
@@ -26,7 +26,7 @@
     "fabric-api": "*",
     "minecraft": ">=26.4",
     "java": ">=25",
-    "collective": ">=9.2"
+    "collective": ">=9.13"
   },
 
   "custom": {
